@@ -2985,9 +2985,6 @@ artifacts:
   security/amazon-robomaker-vulnerability-disclosure.yml:
     method: searched
     evidence: declared in the artifact
-  sla/amazon-robomaker-sla.yml:
-    method: generated
-    evidence: declared in the artifact
   terms/amazon-robomaker-terms-of-service.yml:
     method: harvested
     evidence: declared in the artifact
